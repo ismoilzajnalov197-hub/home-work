@@ -53,6 +53,7 @@
   display: flex;
   gap: 100px;
   margin-left: 500px;
+
   margin-top: -230px;
 }
 .img21 {
@@ -68,4 +69,69 @@
 .paragrf2 {
   color: #666666;
 }
-
+.book {
+  font-size: 40px;
+}
+.loog {
+  color: #555555;
+}
+.foto {
+  display: flex;
+  gap: 100px;
+}
+.logo12 {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+  justify-content: space-between;
+}
+.foto2 {
+  background-color: #f9d15c;
+  width: 1280px;
+  height: 400px;
+}
+.loko {
+  display: flex;
+}
+.koi {
+  font-size: 30px;
+  color: #222222;
+}
+.kol {
+  justify-content: start;
+}
+.logo34 {
+  margin-top: 100px;
+}
+.kou {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+}
+.jol {
+  color: #222222;
+  margin-top: 50px;
+}
+.logo30 {
+  color: #555555;
+}
+.logo23 {
+  border-radius: 16px;
+  height: 30px;
+}
+.logo20 {
+  border-radius: 50px;
+  width: 486px;
+  height: 30px;
+}
+.mol {
+  display: flex;
+  background-color: #eaeceb;
+}
+.lop {
+  color: #555555;
+}
+.kop{
+  display: flex;
+  justify-content: space-between;
+}
